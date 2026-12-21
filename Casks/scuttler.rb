@@ -2,8 +2,8 @@
 # fills in the version and zip sha256 and writes the whole file on every v* tag —
 # edit here, never in the tap (docs/RELEASING.md).
 cask "scuttler" do
-  version "0.9.0"
-  sha256 "687cfb6dfe49572d921a69d97389f25a849d1ccaadc1f51298431e73716851dc"
+  version "0.9.1"
+  sha256 "fb59d987698c92829008497c4760ac499ffe8362eb9c095abebf8aa7da3b5b4a"
 
   url "https://github.com/mitchmalone/scuttler/releases/download/v#{version}/scuttler-#{version}.zip"
   name "scuttler"
